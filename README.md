@@ -2,7 +2,7 @@
 
 > **📚 Learning Project**: This repository demonstrates product development, technical execution, and honest market analysis. While the library works well, market research revealed limited commercial viability.
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![License: MIT](https://img.shields.io/badge/License-Proprietary-red.svg)](https://opensource.org/licenses/MIT)
 [![Node.js](https://img.shields.io/badge/Node.js-18+-green.svg)](https://nodejs.org/)
 [![Status](https://img.shields.io/badge/Status-Portfolio%20Project-blue.svg)]()
 
@@ -152,7 +152,7 @@ This project taught me valuable lessons about:
 
 ## 📄 License
 
-MIT License - feel free to use any code patterns or approaches in your own projects.
+Proprietary License - Permission required for any use. Contact for licensing inquiries.
 
 ---
 
